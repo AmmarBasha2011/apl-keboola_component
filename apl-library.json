@@ -1,20 +1,20 @@
 {
-  "name": "keboola_component",
-  "package": "keboola.component",
-  "version": "1.0.0",
-  "title": "مكتبة keboola_component — مكتبة keboola للغة APL للغة APL",
-  "description": "مكتبة keboola للغة APL. كلمات عربية للغة APL تلف حزمة keboola.",
-  "entry": "keboola_component_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "keboola.component"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "keboola_component"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-keboola_component"
+ "name": "keboola_component",
+ "package": "keboola.component",
+ "version": "1.0.0",
+ "title": "مكتبة keboola_component للغة APL",
+ "description": "مكتبة keboola للغة APL. كلمات عربية للغة APL تلف حزمة keboola.",
+ "entry": "keboola_component_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "keboola.component"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "keboola_component"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-keboola_component"
 }
